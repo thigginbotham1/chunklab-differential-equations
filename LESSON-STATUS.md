@@ -1,7 +1,7 @@
 # Lesson status
 
-| Lesson | Title | Status |
-|---|---|---|
-| D01 | What Is a Differential Equation? | Draft — pending learner review and full browser rendering verification |
-| D02–D60 | See CURRICULUM.md | Planned |
+| Lessons | Status |
+|---|---|
+| D01–D60 | Reconstructed, reviewed, authorized for publication |
 
+Graph drawings visually reviewed and automated model/practice checks passed. Full browser-page layout and pointer/keyboard interaction testing remain outstanding.

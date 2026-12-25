@@ -1,10 +1,10 @@
-# Differential Equations — provisional curriculum
+# Differential Equations — curriculum
 
 ## Part I — Foundations of ODEs
 
 ### Meaning and classification
 
-- D01 — What Is a Differential Equation? (draft; review pending)
+- D01 — What Is a Differential Equation?
 - D02 — Order, Linearity and Classification
 - D03 — Solutions and Families of Solutions
 - D04 — Initial Conditions
